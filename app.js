@@ -12,7 +12,7 @@
       v_rawnaq: "رَوْنَق | RAWNAQ",
       v_rawnaq_tag: "دار الفخامة",
       v_miqyas: "مِقْيَاس | MIQYAS",
-      v_miqyas_tag: "منصة CPQ",
+      v_miqyas_tag: "مختبر التسعير",
       v_madar: "مَدَار | MADAR",
       v_madar_tag: "عتاد معياري",
       view_web: "الويب",
@@ -26,9 +26,12 @@
       mtab_cart: "السلة",
       // RAWNAQ
       r_hero_title: "دار رَوْنَق للعطور النادرة والساعات الميكانيكية",
-      r_hero_desc: "مقتنيات صُممت للبقاء الطويل مع نقش ليزري مذهب حسب الطلب وصناديق عرض من المخمل والجوز الطبيعي.",
+      r_hero_desc: "إصدارات مرقّمة من العود المعتّق والساعات الميكانيكية، بنقش ليزر 24K فوري وصناديق جوز ومخمل فاخرة.",
       r_cta_atelier: "ادخل صالون النقش",
-      r_cta_gallery: "مختارات الدار",
+      r_cta_gallery: "تصفّح الإصدارات المرقّمة",
+      r_proof_1: "إصدارات مرقّمة ومحدودة",
+      r_proof_2: "نقش ليزر 24K بمعاينة فورية",
+      r_proof_3: "شحن مؤمّن وتغليف إهداء",
       r_gallery_title: "أرشيف الإصدارات المرقّمة",
       r_gallery_sub: "تصفح المختارات أو أرسل أي قطعة مباشرة إلى طاولة النقش.",
       r_atelier_title: "صالون النقش بالليزر وتغليف الهدايا",
@@ -39,29 +42,34 @@
       r_engraving: "نص النقش بالليزر",
       r_monogram: "التاريخ أو الأحرف",
       r_add_btn: "اعتماد الطقم وإضافته للسلة",
+      r_send_studio: "انقش هذه القطعة",
       r_search_ph: "ابحث في الأرشيف...",
       // MIQYAS
       m_hero_title: "مختبر مِقْيَاس للوحات المضيئة والتعشيش الهندسي 2D",
       m_hero_desc: "ضبط فوري للأبعاد بالملليمتر، فحص هوامش القص والإضاءة، وحساب الألواح والرولات بأعداد صحيحة دون كسور.",
-      m_jump_ledger: "جدول المقاسات القياسية",
+      m_jump_ledger: "استعرض المقاسات القياسية",
       m_width: "العرض (mm)",
       m_height: "الارتفاع (mm)",
       m_qty: "الكمية (1–500)",
       m_substrate: "الخامة واللوح القياسي",
       m_sign_label: "النص الظاهر على النموذج",
       m_led: "إضاءة الخلفية LED",
-      m_preflight: "طبقات الفحص المسبق Pre-Flight",
+      m_preflight: "فحص ما قبل الطباعة",
       m_sign_preview: "معاينة اللوحة والفحص المسبق",
       m_nest_preview: "خريطة التعشيش الهندسي 2D",
       m_add_btn: "أضف طلب الطباعة والتعشيش للسلة",
+      m_send_studio: "حمّل للمختبر",
       m_ledger_title: "دليل التشغيلات القياسية الجاهزة",
       m_ledger_sub: "اضغط على أي صورة لتكبير النموذج ومواصفاته، أو حمّل المقاس مباشرة إلى المختبر.",
       m_search_ph: "ابحث بالمقاس أو الكود...",
       // MADAR
       d_hero_title: "منظومة مَدَار للعتاد الصناعي وحوسبة الحافة",
-      d_hero_desc: "وحدات معالجة وبوابات استشعار معيارية بهياكل ألومنيوم مؤكسد وتبريد سلبي ومواصفات موثقة للتشغيل المتواصل.",
-      d_cta_matrix: "مصفوفة المقارنة والجملة",
+      d_hero_desc: "وحدات معالجة وبوابات استشعار بهياكل ألومنيوم مؤكسد وتبريد سلبي، مع تسعير جملة فوري بخصم حتى 22% وتشغيل متواصل.",
+      d_cta_matrix: "ابدأ تسعير الجملة والمقارنة",
       d_cta_modules: "استعراض الوحدات",
+      d_proof_1: "خصم جملة حتى 22%",
+      d_proof_2: "ضمان تشغيل 24/7 بدرجة IP68",
+      d_proof_3: "توريد مباشر من الرياض",
       d_modules_title: "وحدات العتاد الصناعي المعيارية",
       d_modules_sub: "أضف وحدات منفردة أو اضغط على أي جهاز لاستعراض مواصفاته وصورته الكاملة.",
       d_studio_title: "مصفوفة المواصفات ومُكوّن مناقصات الجملة",
@@ -89,6 +97,9 @@
       q_col_qty: "الكمية",
       q_col_total: "الإجمالي",
       q_copy_btn: "نسخ ملخص العرض",
+      q_copied_btn: "تم النسخ ✓",
+      q_copy_ref: "نسخ",
+      q_ref_copied_toast: "تم نسخ رقم العرض",
       q_print_btn: "طباعة / حفظ PDF",
       footer_copy: "قَوَام استوديو: ثلاثة عوالم تجارية مستقلة ومحرك تسعير هندسي صحيح",
       sar: "ر.س",
@@ -97,9 +108,11 @@
       inspect_btn: "معاينة",
       included_lbl: "مشمول",
       bulk_add5: "+5 جملة",
+      bulk_word: "جملة",
       ref_model_lbl: "النموذج المرجعي النشط",
       inspect_model_btn: "عرض النموذج",
       empty_cart: "السلة فارغة حالياً. أضف منتجات من أي عالم لإعداد عرض السعر.",
+      empty_cart_cta: "تصفّح المختارات",
       subtotal: "المجموع الفرعي",
       vat15: "ضريبة القيمة المضافة 15%",
       grand_total: "الإجمالي النهائي",
@@ -137,7 +150,10 @@
       r_hero_title: "Maison RAWNAQ Rare Oud & Mechanical Horology",
       r_hero_desc: "Numbered editions crafted for permanence with custom gold laser engraving and velvet or walnut presentation cases.",
       r_cta_atelier: "Enter Engraving Salon",
-      r_cta_gallery: "Explore Lookbook",
+      r_cta_gallery: "Browse Numbered Archive",
+      r_proof_1: "Numbered Limited Editions",
+      r_proof_2: "Live 24K Laser Engraving",
+      r_proof_3: "Insured Presentation Delivery",
       r_gallery_title: "Numbered Edition Archive",
       r_gallery_sub: "Browse the curated lookbook or transfer any edition directly onto the engraving table.",
       r_atelier_title: "Laser Engraving & Gift Box Salon",
@@ -148,11 +164,12 @@
       r_engraving: "Laser Engraving Text",
       r_monogram: "Date or Monogram",
       r_add_btn: "Acquire Bespoke Gift Set",
+      r_send_studio: "Engrave in Salon",
       r_search_ph: "Search archive...",
       // MIQYAS
       m_hero_title: "MIQYAS Illuminated Signage & Zero-Float 2D Nesting Lab",
       m_hero_desc: "Configure dimensions in millimeters, verify bleed and LED illumination, and compute exact sheet or roll packing without floating-point drift.",
-      m_jump_ledger: "Standard Print Ledger",
+      m_jump_ledger: "Browse Standard Runs",
       m_width: "Width (mm)",
       m_height: "Height (mm)",
       m_qty: "Quantity (1–500)",
@@ -163,14 +180,18 @@
       m_sign_preview: "Signage & Pre-Flight Preview",
       m_nest_preview: "2D Cut-Sheet Nesting Map",
       m_add_btn: "Add Custom Print Job to Cart",
+      m_send_studio: "Load in Lab",
       m_ledger_title: "Standard Production Run Ledger",
       m_ledger_sub: "Click any run thumbnail to inspect the full model specs, or load it directly into the CPQ lab.",
       m_search_ph: "Search size or SKU...",
       // MADAR
       d_hero_title: "MADAR Modular Edge Compute & Industrial Hardware",
-      d_hero_desc: "Anodized aluminum edge nodes and IoT gateways engineered for continuous wide-temperature deployment.",
-      d_cta_matrix: "Spec Matrix & Bulk RFQ",
+      d_hero_desc: "Anodized aluminum edge nodes and IoT gateways engineered for continuous 24/7 operation with instant wholesale tiers up to 22% off.",
+      d_cta_matrix: "Start Bulk Quote & Compare",
       d_cta_modules: "Inspect Modules",
+      d_proof_1: "Wholesale Tiers up to 22% Off",
+      d_proof_2: "24/7 IP67 / IP68 Field Rated",
+      d_proof_3: "Direct Riyadh Dispatch",
       d_modules_title: "Modular Hardware Units",
       d_modules_sub: "Add single engineering units or inspect any device for its complete datasheet and gallery view.",
       d_studio_title: "Spec Benchmark Matrix & Bulk SKU Order Builder",
@@ -198,6 +219,9 @@
       q_col_qty: "Qty",
       q_col_total: "Total",
       q_copy_btn: "Copy Quote Summary",
+      q_copied_btn: "Copied ✓",
+      q_copy_ref: "Copy",
+      q_ref_copied_toast: "Quote reference copied",
       q_print_btn: "Print / Save PDF",
       footer_copy: "Qawam-Studio: Three Distinct Commerce Worlds & Deterministic CPQ Engine",
       sar: "SAR",
@@ -206,9 +230,11 @@
       inspect_btn: "Quick View",
       included_lbl: "Included",
       bulk_add5: "+5 Bulk",
+      bulk_word: "Bulk",
       ref_model_lbl: "Active Physical Model",
       inspect_model_btn: "Inspect Model",
       empty_cart: "Your cart is empty. Add items from any world to build a proforma quote.",
+      empty_cart_cta: "Browse Catalog",
       subtotal: "Subtotal",
       vat15: "VAT 15%",
       grand_total: "Grand Total",
@@ -229,6 +255,12 @@
     rawnaq: { ar: "رَوْنَق | RAWNAQ", en: "RAWNAQ | رَوْنَق" },
     miqyas: { ar: "مِقْيَاس | MIQYAS", en: "MIQYAS | مِقْيَاس" },
     madar: { ar: "مَدَار | MADAR", en: "MADAR | مَدَار" },
+  };
+
+  const WORLD_SHORT = {
+    rawnaq: { ar: "رَوْنَق", en: "RAWNAQ" },
+    miqyas: { ar: "مِقْيَاس", en: "MIQYAS" },
+    madar: { ar: "مَدَار", en: "MADAR" },
   };
 
   /* ========================================================================
@@ -723,6 +755,18 @@
     return `${Number(sar).toLocaleString("en-US")} ${t("sar")}`;
   }
 
+  function formatMoneyHtml(sar, prefix = "") {
+    return `<span class="price-pair"><span class="num" dir="ltr">${escHtml(prefix)}${Number(sar).toLocaleString("en-US")}</span><span class="price-unit">${escHtml(t("sar"))}</span></span>`;
+  }
+
+  function formatUnitHtml(val, unit) {
+    return `<span class="price-pair"><span class="num" dir="ltr">${escHtml(val)}</span><span class="price-unit">${escHtml(unit)}</span></span>`;
+  }
+
+  function inspectBadgeHtml() {
+    return `<span class="inspect-badge" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><span>${escHtml(t("inspect_btn"))}</span></span>`;
+  }
+
   function formatKg(grams) {
     return `${(grams / 1000).toFixed(2)} kg`;
   }
@@ -804,6 +848,7 @@
             <div class="rawnaq-plate-frame">
               <button type="button" class="img-inspect-trigger" data-inspect="rawnaq:${it.id}" aria-label="${escHtml(t("inspect_btn"))}: ${escHtml(title)}">
                 <img src="${escHtml(it.image)}" width="1200" height="${isFeature ? 900 : 1500}" loading="eager" decoding="async" alt="${escHtml(title)}" />
+                ${inspectBadgeHtml()}
               </button>
             </div>
             <div class="rawnaq-plate-body">
@@ -816,11 +861,10 @@
               </h3>
               <p class="rawnaq-plate-note">${escHtml(spec)}</p>
               <div class="rawnaq-plate-foot">
-                <span class="rawnaq-plate-price num" dir="ltr">${formatMoney(it.priceSar)}</span>
+                <span class="rawnaq-plate-price">${formatMoneyHtml(it.priceSar)}</span>
                 <div class="rawnaq-plate-actions">
                   <button type="button" class="btn-primary btn-sm" data-rawnaq-add="${it.id}">${escHtml(t("add_cart"))}</button>
-                  <button type="button" class="btn-secondary btn-sm" data-rawnaq-load="${it.id}">${escHtml(t("send_studio"))}</button>
-                  <button type="button" class="btn-secondary btn-sm" data-inspect="rawnaq:${it.id}">${escHtml(t("inspect_btn"))}</button>
+                  <button type="button" class="btn-secondary btn-sm" data-rawnaq-load="${it.id}">${escHtml(t("r_send_studio"))}</button>
                 </div>
               </div>
             </div>
@@ -842,7 +886,7 @@
       (b) => `
       <button type="button" class="swatch-btn ${b.id === state.rawnaq.boxId ? "is-selected" : ""}" data-rawnaq-box="${b.id}" role="radio" aria-checked="${b.id === state.rawnaq.boxId}">
         <span>${escHtml(isAr ? b.nameAr : b.nameEn)}</span>
-        <span class="swatch-chip-price num" dir="ltr">${b.extraSar > 0 ? `+${b.extraSar} ${t("sar")}` : t("included_lbl")}</span>
+        <span class="swatch-chip-price">${b.extraSar > 0 ? formatMoneyHtml(b.extraSar, "+") : escHtml(t("included_lbl"))}</span>
       </button>`
     ).join("");
 
@@ -850,7 +894,7 @@
       (p) => `
       <button type="button" class="swatch-btn ${p.id === state.rawnaq.plaqueId ? "is-selected" : ""}" data-rawnaq-plaque="${p.id}" role="radio" aria-checked="${p.id === state.rawnaq.plaqueId}">
         <span>${escHtml(isAr ? p.nameAr : p.nameEn)}</span>
-        <span class="swatch-chip-price num" dir="ltr">+${p.extraSar} ${t("sar")}</span>
+        <span class="swatch-chip-price">${formatMoneyHtml(p.extraSar, "+")}</span>
       </button>`
     ).join("");
 
@@ -885,11 +929,11 @@
     document.getElementById("rawnaqMetrics").innerHTML = `
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "الإصدار" : "Edition"}</span>
-        <span class="metric-val num" dir="ltr">${formatMoney(ed.priceSar)}</span>
+        <span class="metric-val">${formatMoneyHtml(ed.priceSar)}</span>
       </div>
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "التغليف واللوحة" : "Box & Plaque"}</span>
-        <span class="metric-val num" dir="ltr">+${formatMoney(box.extraSar + plaque.extraSar)}</span>
+        <span class="metric-val">${formatMoneyHtml(box.extraSar + plaque.extraSar, "+")}</span>
       </div>
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "الوزن" : "Weight"}</span>
@@ -897,7 +941,7 @@
       </div>
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "الإجمالي" : "Final Price"}</span>
-        <span class="metric-val metric-val-accent num" dir="ltr">${formatMoney(unitPriceSar)}</span>
+        <span class="metric-val metric-val-accent">${formatMoneyHtml(unitPriceSar)}</span>
       </div>`;
   }
 
@@ -953,15 +997,15 @@
       (l) => `
       <button type="button" class="option-btn ${l.id === state.miqyas.ledId ? "is-selected" : ""}" data-miqyas-led="${l.id}" role="radio" aria-checked="${l.id === state.miqyas.ledId}">
         <span>${escHtml(isAr ? l.nameAr : l.nameEn)}</span>
-        <span class="option-btn-meta num" dir="ltr">${l.extraSar > 0 ? `+${l.extraSar} ${t("sar")}` : escHtml(t("included_lbl"))}</span>
+        <span class="option-btn-meta">${l.extraSar > 0 ? formatMoneyHtml(l.extraSar, "+") : escHtml(t("included_lbl"))}</span>
       </button>`
     ).join("");
 
     const checkDefs = [
-      { key: "cutLine", labelAr: "خط القص (Cut Line)", labelEn: "Cut Line" },
-      { key: "bleedSafe", labelAr: "أمان 3 مم (Bleed)", labelEn: "3mm Bleed Safe" },
-      { key: "grommets", labelAr: "حلقات معدنية (+12)", labelEn: "Grommets (+12)" },
-      { key: "dpiCheck", labelAr: "فحص دقة DPI", labelEn: "DPI Check" },
+      { key: "cutLine", labelAr: "خط القص", labelEn: "Cut Line" },
+      { key: "bleedSafe", labelAr: "أمان قص 3 مم", labelEn: "3mm Bleed Safe" },
+      { key: "grommets", labelAr: "حلقات معدنية (+12 ر.س)", labelEn: "Grommets (+12 SAR)" },
+      { key: "dpiCheck", labelAr: "فحص دقة الطباعة", labelEn: "DPI Check" },
     ];
     document.getElementById("miqyasPreflightChecks").innerHTML = checkDefs
       .map(
@@ -977,9 +1021,9 @@
     const dpiOk = cpq.wMm <= 1600 && cpq.hMm <= 1200;
     document.getElementById("miqyasDpiBadge").textContent = state.miqyas.preflight.dpiCheck
       ? dpiOk
-        ? "300 DPI OPTIMAL"
-        : "150 DPI WIDE FORMAT"
-      : "DPI CHECK OFF";
+        ? isAr ? "300 DPI مثالي" : "300 DPI OPTIMAL"
+        : isAr ? "150 DPI طباعة عريضة" : "150 DPI WIDE FORMAT"
+      : isAr ? "فحص الدقة متوقف" : "DPI CHECK OFF";
 
     // Rich Physical Signage Mockup SVG
     const scale = Math.min(204 / cpq.wMm, 118 / cpq.hMm);
@@ -1042,7 +1086,7 @@
         ${emblemSvg}
         <text x="150" y="${sy + Math.round(drawH * 0.65)}" text-anchor="middle" fill="${faceTextFill}" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, IBM Plex Sans Arabic, sans-serif">${escHtml(signLabel)}</text>
         <text x="150" y="${Math.max(20, sy - 8)}" text-anchor="middle" fill="#34D399" font-size="11" font-weight="600" font-family="JetBrains Mono, monospace">W ${cpq.wMm} mm x H ${cpq.hMm} mm</text>
-        <text x="150" y="191" text-anchor="middle" fill="#9EB0C4" font-size="11" font-family="JetBrains Mono, monospace">${isRollMat ? "ROLL MEDIA" : "SHEET STOCK"} | LED ${cpq.led.watts}W | QTY ${cpq.qty}</text>
+        <text x="150" y="191" text-anchor="middle" direction="${isAr ? "rtl" : "ltr"}" fill="#9EB0C4" font-size="11" font-family="IBM Plex Sans Arabic, JetBrains Mono, sans-serif">${isAr ? `${isRollMat ? "خامة رول" : "لوح قياسي"} · إضاءة ${cpq.led.watts} واط · الكمية ${cpq.qty}` : `${isRollMat ? "ROLL MEDIA" : "SHEET STOCK"} | LED ${cpq.led.watts}W | QTY ${cpq.qty}`}</text>
       </svg>`;
 
     // Single-Path 2D Cut-Sheet / Roll Nesting Map SVG
@@ -1071,8 +1115,14 @@
       }
     }
 
-    const orientExtra = piecesOnFirst > maxVisPieces ? ` · ${maxVisPieces}/${piecesOnFirst} SHOWN` : "";
-    document.getElementById("miqyasOrientBadge").textContent = `${cpq.best.rot}° BEST FIT (${cpq.utilizationPct}%)${orientExtra}`;
+    const orientExtra = piecesOnFirst > maxVisPieces
+      ? isAr
+        ? ` · عرض ${maxVisPieces}/${piecesOnFirst}`
+        : ` · ${maxVisPieces}/${piecesOnFirst} SHOWN`
+      : "";
+    document.getElementById("miqyasOrientBadge").textContent = isAr
+      ? `${cpq.best.rot}° أفضل تعشيش (${cpq.utilizationPct}%)${orientExtra}`
+      : `${cpq.best.rot}° BEST FIT (${cpq.utilizationPct}%)${orientExtra}`;
 
     const stockDimText = cpq.isRoll
       ? `${stockW}mm x ${(cpq.rollLengthMm / 1000).toFixed(2)}m`
@@ -1086,18 +1136,21 @@
         <text x="150" y="193" text-anchor="middle" fill="#CBD5E1" font-size="11" font-family="JetBrains Mono, monospace">${stockDimText}</text>
       </svg>`;
 
-    const stockNeedVal = cpq.isRoll
-      ? `${(cpq.rollLengthMm / 1000).toFixed(2)} m`
-      : `${cpq.sheetsRequired} ${isAr ? "لوح" : "sheets"}`;
+    const stockNeedHtml = cpq.isRoll
+      ? formatUnitHtml((cpq.rollLengthMm / 1000).toFixed(2), isAr ? "م" : "m")
+      : formatUnitHtml(cpq.sheetsRequired, isAr ? "لوح" : "sheets");
     const tierDiscHtml =
       cpq.tierDiscountPct > 0
-        ? `<span class="num" dir="ltr">${cpq.tierDiscountPct}%</span> · <span class="num" dir="ltr">-${cpq.discountSar.toLocaleString("en-US")}</span> ${escHtml(t("sar"))}`
+        ? `<span class="price-pair"><span class="num" dir="ltr">${cpq.tierDiscountPct}%</span><span>·</span>${formatMoneyHtml(cpq.discountSar, "-")}</span>`
         : `<span class="num" dir="ltr">0%</span>`;
+    const perSheetHtml = cpq.isRoll
+      ? formatUnitHtml(cpq.best.cols, isAr ? "/صف" : "/row")
+      : `<span class="num" dir="ltr">${cpq.best.perSheet}</span>`;
 
     document.getElementById("miqyasMetrics").innerHTML = `
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "المطلوب من الخامة" : "Stock Needed"}</span>
-        <span class="metric-val num" dir="ltr">${stockNeedVal}</span>
+        <span class="metric-val">${stockNeedHtml}</span>
       </div>
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "الاستغلال / الهدر" : "Yield / Waste"}</span>
@@ -1113,11 +1166,11 @@
       </div>
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "القطع باللوح" : "Pieces / Sheet"}</span>
-        <span class="metric-val num" dir="ltr">${cpq.isRoll ? cpq.best.cols + "/row" : cpq.best.perSheet}</span>
+        <span class="metric-val">${perSheetHtml}</span>
       </div>
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "الصافي المعتمد" : "Net CPQ Price"}</span>
-        <span class="metric-val metric-val-accent num" dir="ltr">${formatMoney(cpq.netPriceSar)}</span>
+        <span class="metric-val metric-val-accent">${formatMoneyHtml(cpq.netPriceSar)}</span>
       </div>`;
 
     // Horizontal Production Ledger Rows (Larger 220px thumbnails + spec badges + Quick View)
@@ -1155,6 +1208,7 @@
             <div class="ledger-thumb">
               <button type="button" class="img-inspect-trigger" data-inspect="miqyas:${it.id}" aria-label="${escHtml(t("inspect_btn"))}: ${escHtml(title)}">
                 <img src="${escHtml(it.image)}" width="640" height="400" loading="eager" decoding="async" alt="${escHtml(title)}" />
+                ${inspectBadgeHtml()}
               </button>
             </div>
             <div class="ledger-info">
@@ -1166,17 +1220,16 @@
               <div class="ledger-meta-pills">
                 <span class="ledger-chip">${escHtml(isAr ? subObj.nameAr : subObj.nameEn)}</span>
                 <span class="ledger-chip">${escHtml(isAr ? ledObj.nameAr : ledObj.nameEn)}</span>
-                <span class="ledger-chip num" dir="ltr">${it.preset.qty} ${isAr ? "قطعة" : "pcs"}</span>
+                <span class="ledger-chip">${formatUnitHtml(it.preset.qty, isAr ? "قطعة" : "pcs")}</span>
               </div>
             </div>
             <div class="ledger-price-col">
-              <span class="ledger-price num" dir="ltr">${formatMoney(it.priceSar)}</span>
+              <span class="ledger-price">${formatMoneyHtml(it.priceSar)}</span>
               <span class="ledger-weight num" dir="ltr">${formatKg(it.weightGrams)}</span>
             </div>
             <div class="ledger-actions">
               <button type="button" class="btn-primary btn-sm" data-miqyas-add="${it.id}">${escHtml(t("add_cart"))}</button>
-              <button type="button" class="btn-secondary btn-sm" data-miqyas-load="${it.id}">${escHtml(t("send_studio"))}</button>
-              <button type="button" class="btn-secondary btn-sm" data-inspect="miqyas:${it.id}">${escHtml(t("inspect_btn"))}</button>
+              <button type="button" class="btn-secondary btn-sm" data-miqyas-load="${it.id}">${escHtml(t("m_send_studio"))}</button>
             </div>
           </div>`;
         })
@@ -1239,6 +1292,7 @@
             <div class="madar-module-diagram">
               <button type="button" class="img-inspect-trigger" data-inspect="madar:${d.id}" aria-label="${escHtml(t("inspect_btn"))}: ${escHtml(title)}">
                 <img src="${escHtml(d.image)}" width="800" height="600" loading="eager" decoding="async" alt="${escHtml(title)}" />
+                ${inspectBadgeHtml()}
               </button>
             </div>
             <h3 class="madar-module-title">
@@ -1250,11 +1304,10 @@
               <span>${d.powerWatts}W</span>
               <span>${formatKg(d.weightGrams)}</span>
             </div>
-            <div class="madar-module-price num" dir="ltr">${formatMoney(d.priceSar)}</div>
+            <div class="madar-module-price">${formatMoneyHtml(d.priceSar)}</div>
             <div class="madar-module-actions">
               <button type="button" class="btn-primary btn-sm" data-madar-add="${d.id}">${escHtml(t("add_cart"))}</button>
-              <button type="button" class="btn-secondary btn-sm" data-madar-load="${d.id}">${escHtml(t("bulk_add5"))}</button>
-              <button type="button" class="btn-secondary btn-sm btn-inspect-full" data-inspect="madar:${d.id}">${escHtml(t("inspect_btn"))}</button>
+              <button type="button" class="btn-secondary btn-sm" data-madar-load="${d.id}"><span class="num" dir="ltr">+5</span> <span>${escHtml(t("bulk_word"))}</span></button>
             </div>
           </article>`;
         })
@@ -1288,7 +1341,7 @@
         { label: isAr ? "الحماية" : "Ingress", vals: selected.map((d) => ({ text: d.ipLabel, win: d.ipScore === maxIp })) },
         { label: isAr ? "الربط" : "Uplink", vals: selected.map((d) => ({ text: d.uplinkLabel, win: false })) },
         { label: isAr ? "العمر MTBF" : "MTBF", vals: selected.map((d) => ({ text: `${d.mtbfHours.toLocaleString("en-US")} h`, win: d.mtbfHours === maxMtbf })) },
-        { label: isAr ? "السعر" : "Unit Price", vals: selected.map((d) => ({ text: formatMoney(d.priceSar), win: d.priceSar === minPrice })) },
+        { label: isAr ? "السعر" : "Unit Price", vals: selected.map((d) => ({ html: formatMoneyHtml(d.priceSar), win: d.priceSar === minPrice })) },
       ];
 
       bodyEl.innerHTML = rows
@@ -1297,7 +1350,7 @@
             `<tr><td><strong>${escHtml(r.label)}</strong></td>${r.vals
               .map(
                 (v) =>
-                  `<td class="${v.win ? "spec-winner" : ""} num" dir="ltr">${escHtml(v.text)}${
+                  `<td class="${v.win ? "spec-winner" : ""}">${v.html ? v.html : `<span class="num" dir="ltr">${escHtml(v.text)}</span>`}${
                     v.win ? `<span class="winner-mark">${escHtml(t("winner"))}</span>` : ""
                   }</td>`
               )
@@ -1327,14 +1380,14 @@
             <button type="button" class="qty-step-btn num" dir="ltr" data-bulk-step="${d.id}:1">+1</button>
             <button type="button" class="qty-step-btn num" dir="ltr" data-bulk-step="${d.id}:10">+10</button>
           </div>
-          <span class="bulk-line-price num" dir="ltr">${formatMoney(lineTotal)}</span>
+          <span class="bulk-line-price">${formatMoneyHtml(lineTotal)}</span>
         </div>`;
     }).join("");
 
     const bulk = computeMadarBulk();
     const madarTierHtml =
       bulk.tierPct > 0
-        ? `<span class="num" dir="ltr">${bulk.tierPct}%</span> · <span class="num" dir="ltr">-${bulk.discountSar.toLocaleString("en-US")}</span> ${escHtml(t("sar"))}`
+        ? `<span class="price-pair"><span class="num" dir="ltr">${bulk.tierPct}%</span><span>·</span>${formatMoneyHtml(bulk.discountSar, "-")}</span>`
         : `<span class="num" dir="ltr">0%</span>`;
     document.getElementById("madarMetrics").innerHTML = `
       <div class="metric-cell">
@@ -1351,7 +1404,7 @@
       </div>
       <div class="metric-cell">
         <span class="metric-label">${isAr ? "الصافي" : "Bulk Net"}</span>
-        <span class="metric-val metric-val-accent num" dir="ltr">${formatMoney(bulk.netSar)}</span>
+        <span class="metric-val metric-val-accent">${formatMoneyHtml(bulk.netSar)}</span>
       </div>`;
   }
 
@@ -1365,13 +1418,20 @@
     document.getElementById("mobileCartCount").textContent = String(summary.itemCount);
 
     const container = document.getElementById("cartItemsContainer");
-    if (!state.cart.length) {
-      container.innerHTML = `<div class="cart-empty"><p>${escHtml(t("empty_cart"))}</p></div>`;
+    const isEmpty = !state.cart.length;
+    const quoteBtn = document.getElementById("btnOpenQuoteModal");
+    const clearBtn = document.getElementById("btnClearCart");
+    if (quoteBtn) quoteBtn.disabled = isEmpty;
+    if (clearBtn) clearBtn.disabled = isEmpty;
+
+    if (isEmpty) {
+      container.innerHTML = `<div class="cart-empty"><p>${escHtml(t("empty_cart"))}</p><button type="button" class="btn-secondary btn-sm" id="btnEmptyCartBrowse">${escHtml(t("empty_cart_cta"))}</button></div>`;
     } else {
       container.innerHTML = state.cart
         .map((item) => {
           const title = isAr ? item.titleAr : item.titleEn;
           const detail = isAr ? item.detailAr : item.detailEn;
+          const vertLabel = (WORLD_SHORT[item.vertical] && WORLD_SHORT[item.vertical][state.lang]) || item.vertical.toUpperCase();
           const fallbackImg =
             item.vertical === "rawnaq"
               ? "assets/images/rawnaq-hero.jpg"
@@ -1385,7 +1445,7 @@
               <div class="cart-item-lead">
                 <img class="cart-item-thumb" src="${escHtml(thumb)}" width="96" height="96" loading="eager" alt="${escHtml(title)}" />
                 <div>
-                  <div class="cart-item-vert num" dir="ltr">${escHtml(item.vertical.toUpperCase())} · ${escHtml(item.sku)}</div>
+                  <div class="cart-item-vert">${escHtml(vertLabel)} · <span class="num" dir="ltr">${escHtml(item.sku)}</span></div>
                   <div class="cart-item-title">${escHtml(title)}</div>
                 </div>
               </div>
@@ -1398,7 +1458,7 @@
                 <span class="bulk-qty-val num" dir="ltr">${item.qty}</span>
                 <button type="button" class="qty-step-btn num" dir="ltr" data-cart-qty="${item.uid}:1">+</button>
               </div>
-              <strong class="num" dir="ltr">${formatMoney(item.unitPriceSar * item.qty)}</strong>
+              <strong>${formatMoneyHtml(item.unitPriceSar * item.qty)}</strong>
             </div>
           </div>`;
         })
@@ -1406,10 +1466,10 @@
     }
 
     document.getElementById("cartTotalsBox").innerHTML = `
-      <div class="total-line"><span>${escHtml(t("subtotal"))}</span><span class="num" dir="ltr">${formatMoney(summary.subtotalSar)}</span></div>
-      <div class="total-line"><span>${escHtml(t("vat15"))}</span><span class="num" dir="ltr">${formatMoney(summary.vatSar)}</span></div>
+      <div class="total-line"><span>${escHtml(t("subtotal"))}</span><span>${formatMoneyHtml(summary.subtotalSar)}</span></div>
+      <div class="total-line"><span>${escHtml(t("vat15"))}</span><span>${formatMoneyHtml(summary.vatSar)}</span></div>
       <div class="total-line"><span>${escHtml(t("ship_weight"))}</span><span class="num" dir="ltr">${formatKg(summary.totalWeightGrams)}</span></div>
-      <div class="total-line total-line-grand"><span>${escHtml(t("grand_total"))}</span><span class="num" dir="ltr">${formatMoney(summary.grandTotalSar)}</span></div>`;
+      <div class="total-line total-line-grand"><span>${escHtml(t("grand_total"))}</span><span>${formatMoneyHtml(summary.grandTotalSar)}</span></div>`;
   }
 
   function renderQuoteModal() {
@@ -1422,21 +1482,22 @@
       .map((item) => {
         const title = isAr ? item.titleAr : item.titleEn;
         const detail = isAr ? item.detailAr : item.detailEn;
+        const vertLabel = (WORLD_SHORT[item.vertical] && WORLD_SHORT[item.vertical][state.lang]) || item.vertical.toUpperCase();
         return `
         <tr>
           <td><strong>${escHtml(title)}</strong><br/><span class="cart-item-detail">${escHtml(detail)}</span></td>
-          <td class="num" dir="ltr">${escHtml(item.vertical.toUpperCase())}</td>
+          <td>${escHtml(vertLabel)}</td>
           <td class="num" dir="ltr">${item.qty}</td>
-          <td class="num" dir="ltr">${formatMoney(item.unitPriceSar * item.qty)}</td>
+          <td>${formatMoneyHtml(item.unitPriceSar * item.qty)}</td>
         </tr>`;
       })
       .join("");
 
     document.getElementById("quoteTotalsSummary").innerHTML = `
-      <div class="total-line"><span>${escHtml(t("subtotal"))}</span><span class="num" dir="ltr">${formatMoney(summary.subtotalSar)}</span></div>
-      <div class="total-line"><span>${escHtml(t("vat15"))}</span><span class="num" dir="ltr">${formatMoney(summary.vatSar)}</span></div>
+      <div class="total-line"><span>${escHtml(t("subtotal"))}</span><span>${formatMoneyHtml(summary.subtotalSar)}</span></div>
+      <div class="total-line"><span>${escHtml(t("vat15"))}</span><span>${formatMoneyHtml(summary.vatSar)}</span></div>
       <div class="total-line"><span>${escHtml(t("ship_weight"))}</span><span class="num" dir="ltr">${formatKg(summary.totalWeightGrams)}</span></div>
-      <div class="total-line total-line-grand"><span>${escHtml(t("grand_total"))}</span><span class="num" dir="ltr">${formatMoney(summary.grandTotalSar)}</span></div>`;
+      <div class="total-line total-line-grand"><span>${escHtml(t("grand_total"))}</span><span>${formatMoneyHtml(summary.grandTotalSar)}</span></div>`;
   }
 
   function syncChrome() {
@@ -1533,38 +1594,38 @@
       item = RAWNAQ_EDITIONS.find((x) => x.id === id);
       if (!item) return;
       specs = [
-        { k: isAr ? "السعر" : "Price", v: formatMoney(item.priceSar), isNum: true },
+        { k: isAr ? "السعر" : "Price", html: formatMoneyHtml(item.priceSar) },
         { k: isAr ? "الوزن الصافي" : "Net Weight", v: `${item.weightGrams} g`, isNum: true },
         { k: isAr ? "الفئة" : "Category", v: isAr ? item.categoryAr : item.categoryEn, isNum: false },
         { k: isAr ? "التخصيص" : "Personalization", v: isAr ? "نقش ليزر وصندوق إهداء" : "Laser Etch & Case", isNum: false },
       ];
-      secondaryAction = `<button type="button" class="btn-secondary btn-full" data-rawnaq-load="${item.id}" data-close-inspect="1">${escHtml(t("send_studio"))}</button>`;
+      secondaryAction = `<button type="button" class="btn-secondary btn-full" data-rawnaq-load="${item.id}" data-close-inspect="1">${escHtml(t("r_send_studio"))}</button>`;
     } else if (vertical === "miqyas") {
       item = MIQYAS_CATALOG.find((x) => x.id === id);
       if (!item) return;
       const subObj = MIQYAS_SUBSTRATES.find((s) => s.id === item.preset.substrateId) || MIQYAS_SUBSTRATES[0];
       const ledObj = MIQYAS_LEDS.find((l) => l.id === item.preset.ledId) || MIQYAS_LEDS[0];
       specs = [
-        { k: isAr ? "السعر القياسي" : "Standard Unit", v: formatMoney(item.priceSar), isNum: true },
+        { k: isAr ? "السعر القياسي" : "Standard Unit", html: formatMoneyHtml(item.priceSar) },
         { k: isAr ? "الأبعاد القياسية" : "Dimensions", v: `${item.preset.wMm} x ${item.preset.hMm} mm`, isNum: true },
         { k: isAr ? "الخامة" : "Substrate", v: isAr ? subObj.nameAr : subObj.nameEn, isNum: false },
         { k: isAr ? "الإضاءة" : "LED Halo", v: isAr ? ledObj.nameAr : ledObj.nameEn, isNum: false },
         { k: isAr ? "كمية التشغيل" : "Preset Run Qty", v: `${item.preset.qty}`, isNum: true },
         { k: isAr ? "الوزن التقديري" : "Unit Weight", v: formatKg(item.weightGrams), isNum: true },
       ];
-      secondaryAction = `<button type="button" class="btn-secondary btn-full" data-miqyas-load="${item.id}" data-close-inspect="1">${escHtml(t("send_studio"))}</button>`;
+      secondaryAction = `<button type="button" class="btn-secondary btn-full" data-miqyas-load="${item.id}" data-close-inspect="1">${escHtml(t("m_send_studio"))}</button>`;
     } else if (vertical === "madar") {
       item = MADAR_DEVICES.find((x) => x.id === id);
       if (!item) return;
       specs = [
-        { k: isAr ? "سعر الوحدة" : "Unit Price", v: formatMoney(item.priceSar), isNum: true },
+        { k: isAr ? "سعر الوحدة" : "Unit Price", html: formatMoneyHtml(item.priceSar) },
         { k: isAr ? "الحوسبة / السعة" : "Compute", v: item.computeLabel, isNum: true },
         { k: isAr ? "استهلاك الطاقة" : "Power Draw", v: `${item.powerWatts} W`, isNum: true },
         { k: isAr ? "الحماية" : "Ingress", v: item.ipLabel, isNum: true },
         { k: isAr ? "الربط" : "Uplink", v: item.uplinkLabel, isNum: true },
         { k: "MTBF", v: `${item.mtbfHours.toLocaleString("en-US")} h`, isNum: true },
       ];
-      secondaryAction = `<button type="button" class="btn-secondary btn-full" data-madar-load="${item.id}" data-close-inspect="1">${escHtml(t("bulk_add5"))}</button>`;
+      secondaryAction = `<button type="button" class="btn-secondary btn-full" data-madar-load="${item.id}" data-close-inspect="1"><span class="num" dir="ltr">+5</span> <span>${escHtml(t("bulk_word"))}</span></button>`;
     }
 
     const title = isAr ? item.nameAr : item.nameEn;
@@ -1583,7 +1644,7 @@
         (s) => `
       <div class="product-spec-item">
         <dt>${escHtml(s.k)}</dt>
-        <dd${s.isNum ? ' class="num" dir="ltr"' : ""}>${escHtml(s.v)}</dd>
+        <dd${s.isNum ? ' class="num" dir="ltr"' : ""}>${s.html ? s.html : escHtml(s.v)}</dd>
       </div>`
       )
       .join("");
@@ -1806,14 +1867,15 @@
       const cpq = computeMiqyasCPQ();
       const refItem = resolveMiqyasRefItem();
       const unitNet = Math.max(1, Math.round(cpq.netPriceSar / cpq.qty));
-      const stockInfo = cpq.isRoll ? `${(cpq.rollLengthMm / 1000).toFixed(2)}m Roll` : `${cpq.sheetsRequired} Sheets`;
+      const stockInfoAr = cpq.isRoll ? `${(cpq.rollLengthMm / 1000).toFixed(2)} م رول` : `${cpq.sheetsRequired} لوح`;
+      const stockInfoEn = cpq.isRoll ? `${(cpq.rollLengthMm / 1000).toFixed(2)}m Roll` : `${cpq.sheetsRequired} Sheets`;
       addToCart({
         vertical: "miqyas",
         sku: `CPQ-${cpq.wMm}x${cpq.hMm}`,
         titleAr: `طباعة مخصصة ${cpq.wMm}×${cpq.hMm} مم (${cpq.sub.nameAr})`,
         titleEn: `Custom Print ${cpq.wMm}x${cpq.hMm}mm (${cpq.sub.nameEn})`,
-        detailAr: `تعشيش: ${stockInfo} | استغلال ${cpq.utilizationPct}% | LED: ${cpq.led.nameAr}`,
-        detailEn: `Nesting: ${stockInfo} | Yield ${cpq.utilizationPct}% | LED: ${cpq.led.nameEn}`,
+        detailAr: `تعشيش: ${stockInfoAr} | استغلال ${cpq.utilizationPct}% | إضاءة: ${cpq.led.nameAr}`,
+        detailEn: `Nesting: ${stockInfoEn} | Yield ${cpq.utilizationPct}% | LED: ${cpq.led.nameEn}`,
         qty: cpq.qty,
         unitPriceSar: unitNet,
         weightGrams: cpq.pieceGrams,
@@ -1927,6 +1989,14 @@
     document.getElementById("btnCloseCart").addEventListener("click", closeCartDrawer);
     document.getElementById("cartBackdrop").addEventListener("click", closeCartDrawer);
     document.getElementById("cartItemsContainer").addEventListener("click", (e) => {
+      const browseBtn = e.target.closest("#btnEmptyCartBrowse");
+      if (browseBtn) {
+        closeCartDrawer();
+        const catalogMap = { rawnaq: "rawnaqLookbook", miqyas: "miqyasLedger", madar: "madarCatalog" };
+        const dest = document.getElementById(catalogMap[state.vertical]);
+        if (dest) dest.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
       const rem = e.target.closest("[data-cart-remove]");
       const qtyBtn = e.target.closest("[data-cart-qty]");
       if (rem) {
@@ -1943,28 +2013,81 @@
       }
     });
     document.getElementById("btnClearCart").addEventListener("click", () => {
+      if (!state.cart.length) return;
       state.cart = [];
       renderCart();
     });
     document.getElementById("btnOpenQuoteModal").addEventListener("click", () => {
+      if (!state.cart.length) return;
       closeCartDrawer();
       openQuoteModal();
     });
     document.getElementById("btnCloseQuoteModal").addEventListener("click", closeQuoteModal);
     document.getElementById("quoteModalBackdrop").addEventListener("click", closeQuoteModal);
+    let copyBtnTimer = null;
     document.getElementById("btnCopyQuote").addEventListener("click", async () => {
+      const isAr = state.lang === "ar";
       const summary = computeCartSummary();
       const buyer = document.getElementById("quoteBuyerInput").value;
       const ref = document.getElementById("quoteRefNum").textContent;
-      const lines = state.cart.map(
-        (c) => `- [${c.vertical.toUpperCase()}] ${state.lang === "ar" ? c.titleAr : c.titleEn} x${c.qty} = ${c.unitPriceSar * c.qty} SAR`
-      );
-      const text = [`Qawam-Studio Quote ${ref}`, `Client: ${buyer}`, ...lines, `Subtotal: ${summary.subtotalSar} SAR`, `VAT 15%: ${summary.vatSar} SAR`, `Grand Total: ${summary.grandTotalSar} SAR`, `Weight: ${formatKg(summary.totalWeightGrams)}`].join("\n");
+      const lines = state.cart.map((c) => {
+        const vLabel = (WORLD_SHORT[c.vertical] && WORLD_SHORT[c.vertical][state.lang]) || c.vertical.toUpperCase();
+        const name = isAr ? c.titleAr : c.titleEn;
+        return `- [${vLabel}] ${name} ×${c.qty} = ${formatMoney(c.unitPriceSar * c.qty)}`;
+      });
+      const text = isAr
+        ? [
+            `عرض سعر قَوَام استوديو (${ref})`,
+            `العميل: ${buyer}`,
+            ...lines,
+            `المجموع الفرعي: ${formatMoney(summary.subtotalSar)}`,
+            `ضريبة القيمة المضافة 15%: ${formatMoney(summary.vatSar)}`,
+            `الإجمالي النهائي: ${formatMoney(summary.grandTotalSar)}`,
+            `إجمالي الوزن: ${formatKg(summary.totalWeightGrams)}`,
+          ].join("\n")
+        : [
+            `Qawam-Studio Quote ${ref}`,
+            `Client: ${buyer}`,
+            ...lines,
+            `Subtotal: ${formatMoney(summary.subtotalSar)}`,
+            `VAT 15%: ${formatMoney(summary.vatSar)}`,
+            `Grand Total: ${formatMoney(summary.grandTotalSar)}`,
+            `Weight: ${formatKg(summary.totalWeightGrams)}`,
+          ].join("\n");
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(text);
       } catch (_err) {}
+      const btn = document.getElementById("btnCopyQuote");
+      if (btn) {
+        btn.textContent = t("q_copied_btn");
+        btn.classList.add("is-copied");
+        clearTimeout(copyBtnTimer);
+        copyBtnTimer = setTimeout(() => {
+          btn.textContent = t("q_copy_btn");
+          btn.classList.remove("is-copied");
+        }, 1800);
+      }
       showToast(t("copied_toast"));
     });
+    let copyRefTimer = null;
+    const copyRefBtn = document.getElementById("btnCopyQuoteRef");
+    if (copyRefBtn) {
+      copyRefBtn.addEventListener("click", async () => {
+        const ref = document.getElementById("quoteRefNum").textContent.trim();
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(ref);
+        } catch (_err) {}
+        const pill = document.getElementById("quoteRefCopyState");
+        if (pill) {
+          pill.textContent = t("q_copied_btn");
+          clearTimeout(copyRefTimer);
+          copyRefTimer = setTimeout(() => {
+            pill.textContent = t("q_copy_ref");
+          }, 1600);
+        }
+        showToast(`${t("q_ref_copied_toast")}: ${ref}`);
+      });
+    }
     document.getElementById("btnPrintQuote").addEventListener("click", () => window.print());
 
     // Product Quick-View Inspector Events (Global delegation)

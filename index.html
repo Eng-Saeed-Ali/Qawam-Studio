@@ -38,7 +38,7 @@
         </button>
         <button type="button" class="vertical-tab" role="tab" aria-selected="false" data-vertical-btn="miqyas" id="tabMiqyas">
           <span class="v-tab-name" data-i18n="v_miqyas">مِقْيَاس | MIQYAS</span>
-          <span class="v-tab-tag" data-i18n="v_miqyas_tag">منصة CPQ</span>
+          <span class="v-tab-tag" data-i18n="v_miqyas_tag">مختبر التسعير</span>
         </button>
         <button type="button" class="vertical-tab" role="tab" aria-selected="false" data-vertical-btn="madar" id="tabMadar">
           <span class="v-tab-name" data-i18n="v_madar">مَدَار | MADAR</span>
@@ -125,12 +125,17 @@
               <div class="rawnaq-hero-copy">
                 <h1 class="rawnaq-h1" id="rawnaqHeroTitle">دار رَوْنَق للعطور النادرة والساعات الميكانيكية</h1>
                 <p class="rawnaq-lead" id="rawnaqHeroDesc">
-                  مقتنيات صُممت للبقاء الطويل مع نقش ليزري مذهب حسب الطلب وصناديق عرض من المخمل والجوز الطبيعي.
+                  إصدارات مرقّمة من العود المعتّق والساعات الميكانيكية، بنقش ليزر 24K فوري وصناديق جوز ومخمل فاخرة.
                 </p>
                 <div class="rawnaq-hero-actions">
                   <a href="#rawnaqAtelier" class="btn-primary" id="rawnaqCtaAtelier" data-i18n="r_cta_atelier">ادخل صالون النقش</a>
-                  <a href="#rawnaqLookbook" class="btn-secondary" id="rawnaqCtaGallery" data-i18n="r_cta_gallery">مختارات الدار</a>
+                  <a href="#rawnaqLookbook" class="btn-secondary" id="rawnaqCtaGallery" data-i18n="r_cta_gallery">تصفّح الإصدارات المرقّمة</a>
                 </div>
+                <ul class="hero-proof-strip" id="rawnaqProofStrip">
+                  <li data-i18n="r_proof_1">إصدارات مرقّمة ومحدودة</li>
+                  <li data-i18n="r_proof_2">نقش ليزر 24K بمعاينة فورية</li>
+                  <li data-i18n="r_proof_3">شحن مؤمّن وتغليف إهداء</li>
+                </ul>
               </div>
               <figure class="rawnaq-plinth" id="rawnaqHeroPlinth"></figure>
             </div>
@@ -209,7 +214,7 @@
                 </p>
               </div>
               <div class="miqyas-quick-presets" id="miqyasPresetChips">
-                <a href="#miqyasLedger" class="btn-secondary btn-sm" data-i18n="m_jump_ledger">جدول المقاسات القياسية</a>
+                <a href="#miqyasLedger" class="btn-secondary btn-sm" data-i18n="m_jump_ledger">استعرض المقاسات القياسية</a>
               </div>
             </div>
 
@@ -253,7 +258,7 @@
                 </div>
 
                 <div class="control-group">
-                  <span class="control-label" data-i18n="m_preflight">طبقات الفحص المسبق Pre-Flight</span>
+                  <span class="control-label" data-i18n="m_preflight">فحص ما قبل الطباعة</span>
                   <div class="check-grid" id="miqyasPreflightChecks"></div>
                 </div>
               </div>
@@ -265,7 +270,7 @@
                   <div class="blueprint-frame">
                     <div class="canvas-bar">
                       <span class="canvas-title" data-i18n="m_sign_preview">معاينة اللوحة والفحص المسبق</span>
-                      <span class="canvas-meta num" dir="ltr" id="miqyasDpiBadge">300 DPI OPTIMAL</span>
+                      <span class="canvas-meta" id="miqyasDpiBadge">300 DPI مثالي</span>
                     </div>
                     <div class="svg-holder" id="miqyasSignSvg"></div>
                   </div>
@@ -273,7 +278,7 @@
                   <div class="blueprint-frame">
                     <div class="canvas-bar">
                       <span class="canvas-title" data-i18n="m_nest_preview">خريطة التعشيش الهندسي 2D</span>
-                      <span class="canvas-meta num" dir="ltr" id="miqyasOrientBadge">0° BEST FIT</span>
+                      <span class="canvas-meta" id="miqyasOrientBadge">0° أفضل تعشيش</span>
                     </div>
                     <div class="svg-holder" id="miqyasNestSvg"></div>
                   </div>
@@ -315,7 +320,7 @@
               <div class="madar-hero-copy">
                 <h1 class="madar-h1" id="madarHeroTitle">منظومة مَدَار للعتاد الصناعي وحوسبة الحافة</h1>
                 <p class="madar-lead" id="madarHeroDesc">
-                  وحدات معالجة وبوابات استشعار معيارية بهياكل ألومنيوم مؤكسد وتبريد سلبي ومواصفات موثقة للتشغيل المتواصل.
+                  وحدات معالجة وبوابات استشعار بهياكل ألومنيوم مؤكسد وتبريد سلبي، مع تسعير جملة فوري بخصم حتى 22% وتشغيل متواصل.
                 </p>
                 <div class="madar-spec-tags num" dir="ltr">
                   <span class="spec-tag">64 TOPS NPU</span>
@@ -324,9 +329,14 @@
                   <span class="spec-tag">-40°C..+85°C</span>
                 </div>
                 <div class="madar-hero-actions">
-                  <a href="#madarStudio" class="btn-primary" data-i18n="d_cta_matrix">مصفوفة المقارنة والجملة</a>
+                  <a href="#madarStudio" class="btn-primary" data-i18n="d_cta_matrix">ابدأ تسعير الجملة والمقارنة</a>
                   <a href="#madarCatalog" class="btn-secondary" data-i18n="d_cta_modules">استعراض الوحدات</a>
                 </div>
+                <ul class="hero-proof-strip" id="madarProofStrip">
+                  <li data-i18n="d_proof_1">خصم جملة حتى 22%</li>
+                  <li data-i18n="d_proof_2">ضمان تشغيل 24/7 بدرجة IP68</li>
+                  <li data-i18n="d_proof_3">توريد مباشر من الرياض</li>
+                </ul>
               </div>
               <div class="madar-blueprint-bay" id="madarHeroSchematic"></div>
             </div>
@@ -455,7 +465,9 @@
       <div class="cart-totals" id="cartTotalsBox"></div>
       <div class="drawer-actions">
         <button type="button" class="btn-primary btn-full" id="btnOpenQuoteModal" data-i18n="cart_quote_btn">إصدار فاتورة وعرض سعر فوري</button>
-        <button type="button" class="btn-secondary btn-full" id="btnClearCart" data-i18n="cart_clear_btn">تفريغ السلة</button>
+        <div class="drawer-destructive-row">
+          <button type="button" class="btn-ghost-danger" id="btnClearCart" data-i18n="cart_clear_btn">تفريغ السلة</button>
+        </div>
       </div>
     </div>
   </aside>
@@ -479,7 +491,13 @@
           <span class="quote-subtext" id="quoteIssuerSub">حي العليا التجاري، الرياض</span>
         </div>
         <div class="quote-ref-col">
-          <div><span data-i18n="q_number">رقم العرض:</span> <strong class="num" dir="ltr" id="quoteRefNum">QWM-2026-4092</strong></div>
+          <div class="quote-ref-line">
+            <span data-i18n="q_number">رقم العرض:</span>
+            <button type="button" class="quote-ref-copy-btn" id="btnCopyQuoteRef" aria-label="نسخ رقم العرض">
+              <strong class="num" dir="ltr" id="quoteRefNum">QWM-2026-4092</strong>
+              <span class="copy-ref-pill" id="quoteRefCopyState" data-i18n="q_copy_ref">نسخ</span>
+            </button>
+          </div>
           <div><span data-i18n="q_date">التاريخ:</span> <strong class="num" dir="ltr" id="quoteDateText">2026-11-18</strong></div>
         </div>
       </div>

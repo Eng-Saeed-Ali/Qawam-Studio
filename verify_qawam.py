@@ -140,6 +140,12 @@ function assert(cond, msg) {
   assert(!(await page.locator("#worldMiqyas").isVisible()), "MIQYAS world should be hidden");
   const deskRawnaq = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }));
   assert(deskRawnaq.sw <= deskRawnaq.iw, `RAWNAQ desktop overflow: ${deskRawnaq.sw} > ${deskRawnaq.iw}`);
+  const arTrackingOk = await page.evaluate(() => {
+    const h = document.querySelector("#rawnaqHeroTitle");
+    const ls = parseFloat(getComputedStyle(h).letterSpacing);
+    return Number.isNaN(ls) || Math.abs(ls) < 0.01;
+  });
+  assert(arTrackingOk, "RAWNAQ Arabic H1 must have 0 letter-spacing");
   const imgRawnaq = await verifyVisibleImages("RAWNAQ", 5);
   await page.screenshot({ path: path.join(SHOT_DIR, "desktop-rawnaq.png"), fullPage: true });
 
@@ -211,6 +217,13 @@ function assert(cond, msg) {
   assert(await page.locator("#worldMadar").isVisible(), "MADAR world should be visible");
   const deskMadar = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }));
   assert(deskMadar.sw <= deskMadar.iw, `MADAR desktop overflow: ${deskMadar.sw} > ${deskMadar.iw}`);
+  const madarTrackingOk = await page.evaluate(() => {
+    return Array.from(document.querySelectorAll("#worldMadar h1, #worldMadar h2, #worldMadar h3")).every((el) => {
+      const ls = parseFloat(getComputedStyle(el).letterSpacing);
+      return Number.isNaN(ls) || Math.abs(ls) < 0.01;
+    });
+  });
+  assert(madarTrackingOk, "MADAR Arabic headings must have 0 letter-spacing");
 
   const beforeCols = await page.locator("#madarSpecHead th").count();
   await page.click('[data-madar-toggle="poe-switch-24p"]');
@@ -249,6 +262,17 @@ function assert(cond, msg) {
   assert(quoteRows >= 3, `Expected >= 3 quote rows, got ${quoteRows}`);
   await page.click("#btnCopyQuote");
   await page.click("#btnCloseQuoteModal");
+
+  // 4b. Empty Cart Guard & Recovery CTA Check
+  await page.click("#mTabCart");
+  await page.waitForTimeout(150);
+  await page.click("#btnClearCart");
+  await page.waitForTimeout(150);
+  assert(await page.locator("#btnOpenQuoteModal").isDisabled(), "Quote button must be disabled when cart is empty");
+  assert(await page.locator("#btnEmptyCartBrowse").isVisible(), "Empty cart recovery CTA must be visible");
+  await page.click("#btnEmptyCartBrowse");
+  await page.waitForTimeout(150);
+  assert(!(await page.locator("#cartDrawer").isVisible()), "Empty cart recovery CTA should close cart drawer");
 
   // 5. Mobile 390x844 Overflow Check Across All 3 Worlds
   await page.setViewportSize({ width: 390, height: 844 });
