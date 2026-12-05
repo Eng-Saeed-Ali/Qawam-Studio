@@ -16,7 +16,7 @@ Qawam-Studio (`قَوَام استوديو`) is a dependency-free, production-ve
 
 - **Native Arabic `RTL` ↔ English `LTR` Engine:** Switches `dir="rtl"` ↔ `dir="ltr"`, typography stacks (`Amiri` + `IBM Plex Sans Arabic` ↔ `Cormorant Garamond` + `Plus Jakarta Sans`), and all domain copy dynamically, while isolating SKU codes, dimensions, weights, and currency values with `dir="ltr"` and `JetBrains Mono` (`tabular-nums`).
 - **Desktop Web Store ↔ Interactive Mobile App Simulator:** Toggling `data-view="mobile"` wraps the active storefront inside an interactive mobile device shell featuring a status bar, category rail, and persistent 4-tab bottom navigation bar (`Home` | `Store` | `Studio` | `Cart`).
-- **Cross-World Cart Drawer & Proforma Tax Invoice Modal:** Accumulates custom engraved editions, millimeter-exact nested print jobs, and corporate bulk hardware tenders into one consolidated cart, computing `15% VAT` and shipping weight (`kg`) with instant clipboard export and `@media print` PDF formatting.
+- **Cross-World Cart Drawer & Proforma Tax Invoice Modal:** Accumulates custom engraved editions, millimeter-exact nested print jobs, and corporate bulk hardware tenders into one consolidated cart, computing `15% VAT` and shipping weight (`kg`) with empty-cart recovery, localized clipboard export, one-click Quote Ref copy, and borderless `@media print` PDF formatting.
 
 ---
 
@@ -26,7 +26,7 @@ Each vertical enforces its own surface polarity, corner geometry, spatial grid h
 
 | Vertical | Surface Polarity & Palette | Spatial DOM Archetype | Interactive Workbench |
 | :--- | :--- | :--- | :--- |
-| **`01. رَوْنَق \| RAWNAQ`**<br>*Rare Oud & Mechanical Horology* | Light Porcelain Gallery<br>`#ffffff` · Bronze Gold `#855106` | Editorial hero split + asymmetric full-bleed feature lookbook (`grid-column: 1 / -1`) & 3-plate archive | **Laser Engraving & Gift Case Salon** — live bottle/watch tray composer with Velvet, Burnt Walnut, or Warm Stone Shagreen box & 24K Gold / Rose Bronze / Platinum plaque etching |
+| **`01. رَوْنَق \| RAWNAQ`**<br>*Rare Oud & Mechanical Horology* | Warm Alabaster Gallery<br>`#faf8f5` · Bronze Gold `#855106` | Editorial hero split + asymmetric full-bleed feature lookbook (`grid-column: 1 / -1`) & 3-plate archive | **Laser Engraving & Gift Case Salon** — live bottle/watch tray composer with Velvet, Burnt Walnut, or Warm Stone Shagreen box & 24K Gold / Rose Bronze / Platinum plaque etching |
 | **`02. مِقْيَاس \| MIQYAS`**<br>*Illuminated Signage & Print CPQ* | Deep Blueprint Darkroom<br>`#0b121c` · Emerald `#10b981` | Immediate 3-zone CPQ workbench above a wide `220×138px` Horizontal Production Run Ledger | **Signage Mockup & 2D Nesting Lab** — millimeter sizing, editable face text (`#miqyasSignTextInput`), multi-layer LED halo SVG filters (`3000K`, `6500K`, Emerald), corner standoffs, grommets & single-path 2D sheet/roll nesting |
 | **`03. مَدَار \| MADAR`**<br>*Edge Compute & Industrial Hardware* | Anodized Aluminum & Safety Orange<br>`#e8ebee` · `#b53808` | Technical spec-tag hero + 4-column modular chassis grid (`4px` radii) & dual B2B engineering bay | **Spec Benchmark & Bulk Tender Builder** — 2–3 device side-by-side matrix highlighting optimal Compute, Power (`W`), Ingress (`IP`), and `MTBF`, paired with a multi-SKU wholesale quantity matrix |
 
@@ -51,7 +51,7 @@ All financial, mass, and nested cutting calculations avoid IEEE-754 floating-poi
 
 ## 4. Quick-View Inspector & Interactive Flows
 
-- **Unified Quick-View Modal (`#productModal`):** Clicking any product image, title link, or `Quick View` (`معاينة`) button across `RAWNAQ`, `MIQYAS`, or `MADAR` opens an isolated accessible inspector (`role="dialog"`, `aria-modal="true"`, `Escape` dismissal) displaying the full photograph, per-vertical engineering specs, cart addition, and direct transfer into the world configurator.
+- **Unified Quick-View Modal (`#productModal`):** Clicking any product image (with touch-safe `Quick View` / `معاينة` badge) or title link across `RAWNAQ`, `MIQYAS`, or `MADAR` opens an isolated accessible inspector (`role="dialog"`, `aria-modal="true"`, `Escape` dismissal) displaying the full photograph, per-vertical engineering specs, cart addition, and direct transfer into the world configurator.
 - **Bidirectional Text Discipline:** All Arabic specification values render cleanly in native `RTL` while pure numeric strings (prices, millimeters, kilograms, `MTBF` hours, `SFP+` ratings) remain isolated via `dir="ltr"`.
 
 ---
@@ -61,7 +61,7 @@ All financial, mass, and nested cutting calculations avoid IEEE-754 floating-poi
 All `14` product and hero photographs stored under `assets/images/` are unbranded local high-resolution assets visually matched to their catalog metadata. Every release passes a strict two-tier automated verification gate via `verify_qawam.py`:
 
 - **Tier 1 — Static & Rendered Audit (`DO_NOT_TRACK=1 impeccable detect --json`):** Verified on both Desktop (`1440×900`) and Mobile (`390×844`) across `?vertical=rawnaq`, `?vertical=miqyas`, and `?vertical=madar` with **`0` primary findings** (`primaryCount: 0` across all 6 passes).
-- **Tier 2 — Headless Chrome Playwright E2E & Image Integrity Gate:** Verified **PASS** (`imgRawnaq: 6`, `imgMiqyas: 5`, `imgMadar: 9` — `100%` loaded with `naturalWidth ≥ 400` and `naturalHeight ≥ 300`), live SVG sign labeling (`NOOR TOWER`), Quick-View Modal image & spec integrity, multi-world `quoteRows: 4`, `0` console errors, `0` page errors, `0` failed requests, and `0` horizontal overflow (`scrollWidth ≤ innerWidth` at `1440px` and `390px`).
+- **Tier 2 — Headless Chrome Playwright E2E & Image Integrity Gate:** Verified **PASS** (`imgRawnaq: 6`, `imgMiqyas: 5`, `imgMadar: 9` — `100%` loaded with `naturalWidth ≥ 400` and `naturalHeight ≥ 300`), live SVG sign labeling (`NOOR TOWER`), Quick-View Modal image & spec integrity, multi-world `quoteRows: 4`, `0` console errors, `0` page errors, `0` failed requests, `0` horizontal overflow (`scrollWidth ≤ innerWidth` at `1440px` and `390px`), `0px` Arabic heading `letter-spacing`, and empty-cart checkout guard.
 
 ---
 
@@ -69,10 +69,10 @@ All `14` product and hero photographs stored under `assets/images/` are unbrande
 
 | File / Directory | Purpose | Verified LOC / Count |
 | :--- | :--- | :---: |
-| `index.html` | Semantic 3-world DOM architecture, mobile shell chrome, Cart Drawer, Quote & Product Modals | `506` lines |
-| `styles.css` | Per-world CSS custom property palettes, responsive grids, Print styles & Mobile simulator | `2,077` lines |
-| `app.js` | Bilingual `I18N`, domain catalogs, Zero-Float 2D Nesting & Bulk CPQ calculators, Quick-View & DOM renderers | `1,898` lines |
-| `verify_qawam.py` | Local HTTP daemon + `impeccable detect` (Desktop & Mobile) + Playwright E2E gate | `303` lines |
+| `index.html` | Semantic 3-world DOM architecture, mobile shell chrome, Cart Drawer, Quote & Product Modals | `524` lines |
+| `styles.css` | Per-world CSS custom property palettes, responsive grids, Print styles & Mobile simulator | `2,419` lines |
+| `app.js` | Bilingual `I18N`, domain catalogs, Zero-Float 2D Nesting & Bulk CPQ calculators, Quick-View & DOM renderers | `2,016` lines |
+| `verify_qawam.py` | Local HTTP daemon + `impeccable detect` (Desktop & Mobile) + Playwright E2E gate | `326` lines |
 | `design-system/qawam-studio/MASTER.md` | Multi-world visual tokens, contrast rules & typographic scale specification | `166` lines |
 | `HANDOFF.md` | Engineering summary & verification snapshot in ASD-STE100 Simplified Technical English | `18` lines |
 | `assets/images/*.jpg` | Curated unbranded studio product & hardware photography (`RAWNAQ` `5`, `MIQYAS` `4`, `MADAR` `5`) | `14` JPEGs |
